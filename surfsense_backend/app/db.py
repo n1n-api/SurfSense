@@ -117,6 +117,7 @@ class LiteLLMProvider(str, Enum):
     DATABRICKS = "DATABRICKS"
     COMETAPI = "COMETAPI"
     HUGGINGFACE = "HUGGINGFACE"
+    N1N = "N1N"
     CUSTOM = "CUSTOM"
 
 

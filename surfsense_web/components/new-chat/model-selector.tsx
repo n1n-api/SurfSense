@@ -58,6 +58,8 @@ const getProviderIcon = (provider: string) => {
 			return <Settings2 className={cn(iconClass, "text-gray-500")} />;
 		case "XAI":
 			return <Bot className={cn(iconClass, "text-violet-500")} />;
+		case "N1N":
+			return <Zap className={cn(iconClass, "text-yellow-500")} />;
 		default:
 			return <Bot className={cn(iconClass, "text-muted-foreground")} />;
 	}

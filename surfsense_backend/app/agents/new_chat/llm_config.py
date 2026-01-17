@@ -48,6 +48,7 @@ PROVIDER_MAP = {
     "DATABRICKS": "databricks",
     "COMETAPI": "cometapi",
     "HUGGINGFACE": "huggingface",
+    "N1N": "openai",
     "CUSTOM": "custom",
 }
 

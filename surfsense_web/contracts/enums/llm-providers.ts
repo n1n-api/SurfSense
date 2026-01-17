@@ -175,9 +175,17 @@ export const LLM_PROVIDERS: LLMProvider[] = [
 		description: "Databricks Model Serving",
 	},
 	{
+		value: "N1N",
+		label: "n1n",
+		example: "gpt-4o, claude-3-5-sonnet, deepseek-chat",
+		description: "Powerful LLM aggregation platform",
+		apiBase: "https://api.n1n.ai/v1",
+	},
+	{
 		value: "CUSTOM",
 		label: "Custom Provider",
 		example: "your-custom-model",
 		description: "Custom OpenAI-compatible endpoint",
+		apiBase: "",
 	},
 ];
